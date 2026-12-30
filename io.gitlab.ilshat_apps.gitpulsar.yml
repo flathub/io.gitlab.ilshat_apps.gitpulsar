@@ -58,6 +58,6 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/ilshat-apps/gitpulsar.git
-        tag: v1.6.0
-        commit: bcae430ea82ed519b80c5da9f8950f63ad822d1f
+        tag: v1.6.1
+        commit: 7ee5728006812af04bb5a389ecc4235d043a8f1c
       - cargo-sources.json
